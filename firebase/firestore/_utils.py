@@ -85,7 +85,7 @@ def _decode_datastore(value):
 	elif value.get('doubleValue'):
 		return float(value['doubleValue'])
 
-	elif isinstance(value.get('stringValue'), str):
+	elif isinstance(value.get('stringValue'), str) and value.get('stringValue') is not None:
 		return str(value['stringValue'])
 
 	elif value.get('mapValue'):
